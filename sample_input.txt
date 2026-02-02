@@ -1,0 +1,26 @@
+ystem log entry:
+
+User registered with email john.doe@example.com
+Attempted backup email admin@@evil.com
+
+User website: https://www.example.com/profile
+Suspicious link: javascript:alert('xss')
+
+Contact numbers:
+(123) 456-7890
+123.456.7890
+
+Payment processing:
+Credit card used: 1234-5678-9012-3456
+Invalid card: 1234-5678-9012
+
+Session times:
+Login time: 14:30
+Logout time: 2:45 PM
+
+User bio:
+<p>Hello world</p>
+<script>alert("hack")</script>
+
+Social media tags:
+#Frontend #WebDev #123Invalid

@@ -1,0 +1,27 @@
+{
+    "html_tags": [
+        "<p>", 
+        "</p>"
+    ], 
+    "hashtags": [
+        "#Frontend", 
+        "#WebDev"
+    ], 
+    "times": [
+        "14:30", 
+        "2:45 PM"
+    ], 
+    "credit_cards": [
+        "**** **** **** 3456"
+    ], 
+    "urls": [
+        "https://www.example.com/profile"
+    ], 
+    "phone_numbers": [
+        "(123) 456-7890", 
+        "123.456.7890"
+    ], 
+    "emails": [
+        "john.doe@example.com"
+    ]
+}
